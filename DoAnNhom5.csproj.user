@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FormForgotPW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormRegisted.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsBaoCaoThongKe\FormTheoMatHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsBaoCaoThongKe\FormTKTheoKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsBaoCaoThongKe\FormTKTheoThang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDanhMuc\FormUpdateGoods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDanhMuc\FormUpdateGoodsType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDanhMuc\FormUpdateKH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDanhMuc\FormUpdateNCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDatVaNhan\FormLapDonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDatVaNhan\FormNhanHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsDatVaNhan\FormThanhToan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsQLyBanHang\FormGiaoHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsQLyBanHang\FormLapHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsQLyBanHang\FormLapPhieuGhiNo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormsQLyBanHang\FormPhieuHen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
